@@ -1,17 +1,5 @@
 
-# CSV,        READ DATA        TRANSFORM DATA            WRITE DATA            Parquest
-# JSON,                                                                      AVARO
-# XML                                                                        Delta
-#                                                                            JDBC
-#            Dataframe reader   Dataframer             Dataframe writer
-#            API                API                    API
 
-#                              Data types
-#                              Row
-#                              col
-#                              Funtion
-#                              Window
-#                              Grouping
 
 In any kind of ETL data processing, we have some input data, and the input data can be in files with various formats such as CSV, JSON, etc., or in tables or even in real time streams.
 
